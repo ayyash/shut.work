@@ -1,13 +1,20 @@
 .shut-inline {
-    .label();
-    background-color: @grey-light;
-    font-size: 95%;
+	.label();
+	background-color: @grey-light;
+	font-size: 95%;
 }
 
 pre {
-    .scroll(5px);
+	.scroll(5px);
 }
 
 pre[class*=language-] {
-    font-size: 0.8em;
+	font-size: 0.8em;
+}
+
+pre[class*=language-],
+pre[class*=language-]>code {
+	tab-size: 2 !important;
+	-moz-tab-size: 2;
+
 }

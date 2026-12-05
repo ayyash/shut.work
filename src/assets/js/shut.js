@@ -42,7 +42,7 @@ class Modal {
     }
     show = () => {
 
-         this.modalElement.style.display = 'block';
+         this.modalElement.style.display = '';
          document.body.classList.add(this.config.bodyCss);
     };
 

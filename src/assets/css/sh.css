@@ -128,17 +128,11 @@ textarea {
 /* rem */
 /* icons*/
 @font-face {
-  font-family: "sh";
+  font-family: "shut";
   font-display: block;
-  src: local('sh'), url("../fonts/sh.ttf") format("truetype"), url("../fonts/sh.woff") format("woff"), url("../fonts/sh.svg#icons") format("svg");
+  src: local('shut'), url("../fonts/shut.woff") format("woff"), url("../fonts/shut.ttf") format("truetype"), url("../fonts/shut.svg#icons") format("svg");
   font-weight: normal;
   font-style: normal;
-}
-@media screen and (-webkit-min-device-pixel-ratio: 0) {
-  @font-face {
-    font-family: "sh";
-    src: url("../fonts/sh.svg#icons") format("svg");
-  }
 }
 .liga,
 .symbol:before,
@@ -149,7 +143,7 @@ textarea {
 .collapse-icon:after,
 .modal-close:before,
 .my-new-icon:before {
-  font-family: 'sh';
+  font-family: 'shut';
   text-transform: none;
   font-style: normal;
   font-weight: normal;
@@ -173,7 +167,8 @@ textarea {
   /* ligatures? */
   content: attr(data-icon);
   vertical-align: middle;
-  font-size: 150%;
+  font-size: 120%;
+  line-height: 1;
 }
 .icon-inline:before {
   margin-inline-end: 1.5rem;
@@ -1077,7 +1072,7 @@ table.rich tfoot td {
 .row-c.ucc-12 > li {
   width: 100%;
 }
-@container (width > 480px ) {
+@container (width > 480px) {
   .row-c .cxs-1,
   .row-c.ucxs-1 > li {
     width: 8.33333333%;
@@ -1127,7 +1122,7 @@ table.rich tfoot td {
     width: 100%;
   }
 }
-@container (width > 720px ) {
+@container (width > 720px) {
   .row-c .cmd-1,
   .row-c.ucmd-1 > li {
     width: 8.33333333%;
@@ -1177,7 +1172,7 @@ table.rich tfoot td {
     width: 100%;
   }
 }
-@container (width > 960px ) {
+@container (width > 960px) {
   .row-c .clg-1,
   .row-c.uclg-1 > li {
     width: 8.33333333%;
@@ -2019,6 +2014,53 @@ a[rel="track"]:hover {
 /*******************/
 /* site defined vars */
 /* spacing and layout */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  padding-top: 100px;
+  height: 100vh;
+  line-height: 1.6;
+  font-weight: 400;
+}
+.herospaced {
+  margin-bottom: 100px;
+}
+.f1,
+.f2 {
+  line-height: 1.4;
+}
+.f4 {
+  font-weight: 400;
+}
+.weight-bolder {
+  font-weight: 900;
+}
+.anchor-target {
+  position: relative;
+  top: -80px;
+}
+.about {
+  background: transparent url("/assets/images/ubg.avif") no-repeat;
+  box-shadow: inset 0px -159px 13px #fff;
+  background-position: center -55px;
+  background-size: cover;
+}
+.about .f1 {
+  margin-block-end: 65%;
+}
+.about p {
+  background-color: #ffffffbb;
+}
+.icon-warn:before {
+  content: "\ea08";
+}
+.icon-tick:before {
+  content: "\ea52";
+}
+.icon-info:before {
+  content: "\ea0c";
+}
 .icon-search:before {
   content: "\e90c";
 }
@@ -2155,6 +2197,11 @@ pre::-webkit-scrollbar-thumb:horizontal {
 }
 pre[class*=language-] {
   font-size: 0.8em;
+}
+pre[class*=language-],
+pre[class*=language-] > code {
+  tab-size: 2 !important;
+  -moz-tab-size: 2;
 }
 .myclass {
   color: #fff;
@@ -2653,7 +2700,7 @@ pre[class*=language-] {
   background-color: rgba(0, 151, 167, 0.5);
   /*this is for plain icons content */
   content: "\e90d";
-  font-family: 'sh';
+  font-family: 'shut';
 }
 .tight-box {
   overflow: hidden;
@@ -2835,44 +2882,6 @@ header nav a {
   .page.withoutline .container {
     padding-right: 7vw;
   }
-}
-html {
-  scroll-behavior: smooth;
-}
-body {
-  padding-top: 100px;
-  height: 100vh;
-  line-height: 1.6;
-  font-weight: 400;
-}
-.herospaced {
-  margin-bottom: 100px;
-}
-.f1,
-.f2 {
-  line-height: 1.4;
-}
-.f4 {
-  font-weight: 400;
-}
-.weight-bolder {
-  font-weight: 900;
-}
-.anchor-target {
-  position: relative;
-  top: -80px;
-}
-.about {
-  background: transparent url("/assets/images/ubg.avif") no-repeat;
-  box-shadow: inset 0px -159px 13px #fff;
-  background-position: center -55px;
-  background-size: cover;
-}
-.about .f1 {
-  margin-block-end: 65%;
-}
-.about p {
-  background-color: #ffffffbb;
 }
 .forprint {
   display: none;

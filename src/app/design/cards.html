@@ -1,0 +1,196 @@
+---
+layout: "design"
+title: "Cards"
+---
+
+<section>
+	<p>Here are some of the most used patterns of cards, individual and within a list.
+	</p>
+
+
+</section>
+
+<section>
+
+	<div class="border-grey-light">
+		<div class="box">
+			<div class="card">
+				<div class="rspace">
+					<i class="liga green">tick</i>
+				</div>
+				<div class="content">
+					<h4 class="f4">Card Title</h4>
+					<p>This is a simple card with a title and some content.</p>
+				</div>
+				<div class="tail">
+					<i class="liga">menu</i>
+				</div>
+			</div>
+
+		</div>
+		<div class="box box-grey-dark">
+{% highlight "html" %}
+<div class="card">
+	<div class="rspace">
+		<i class="liga green">tick</i>
+	</div>
+	<div class="content">
+		<h4 class="f4">Card Title</h4>
+		<p>This is a simple card with a title and some content.</p>
+	</div>
+	<div class="tail">
+		<i class="liga">menu</i>
+	</div>
+</div>
+{% endhighlight %}
+		</div>
+	</div>
+</section>
+
+<section>
+
+	<p>A list of vertical cards showing with the tail vertically aligned to the bottom of the card.
+	</p>
+	<div class="border-grey-light">
+		<div class="box">
+
+			<ul class="row-spaced uc-4">
+				<li class="card card-v">
+						<div>
+							<a class="dblock"><img class="image-fill" src="/assets/images/upl1.png"></a>
+						</div>
+						<div class="content">
+							<h4 class="f4">Card Title</h4>
+							<p>This is a simple card with a title and some content.</p>
+						</div>
+						<div class="tail-v">
+							<div class="del">$50.00</div>
+							<span class="red weight-bold">$23.00</span>
+						</div>
+				</li>
+				<li class="card card-v">
+						<div>
+							<a class="dblock"><img class="image-fill" src="/assets/images/upl1.png"></a>
+						</div>
+						<div class="content">
+							<h4 class="f4">Card Title</h4>
+						</div>
+						<div class="tail-v">
+							<div class="del">$50.00</div>
+							<span class="red weight-bold">$23.00</span>
+						</div>
+
+				</li>
+				<li class="card card-v" >
+					<div>
+							<a class="dblock"><img class="image-fill" src="/assets/images/upl1.png"></a>
+						</div>
+						<div class="content">
+							<h4 class="f4">Card Title</h4>
+							<p>This is a simple card with a title and some content.</p>
+						</div>
+						<div class="tail-v">
+							<span class="red weight-bold">$23.00</span>
+						</div>
+				</li>
+			</ul>
+
+
+		</div>
+		<div class="box box-grey-dark">
+			{% highlight "html" %}
+<ul class="row-spaced uc-4">
+	<li class="card card-v">
+			<div>
+				<a class="dblock"><img class="image-fill" src="/assets/images/upl1.png"></a>
+			</div>
+			<div class="content">
+				<h4 class="f4">Card Title</h4>
+				<p>This is a simple card with a title and some content.</p>
+			</div>
+			<div class="tail-v">
+				<div class="del">$50.00</div>
+				<span class="red weight-bold">$23.00</span>
+			</div>
+	</li>
+	<li class="card card-v">
+			<div>
+				<a class="dblock"><img class="image-fill" src="/assets/images/upl1.png"></a>
+			</div>
+			<div class="content">
+				<h4 class="f4">Card Title</h4>
+			</div>
+			<div class="tail-v">
+				<div class="del">$50.00</div>
+				<span class="red weight-bold">$23.00</span>
+			</div>
+
+	</li>
+	<li class="card card-v" >
+		<div>
+				<a class="dblock"><img class="image-fill" src="/assets/images/upl1.png"></a>
+			</div>
+			<div class="content">
+				<h4 class="f4">Card Title</h4>
+				<p>This is a simple card with a title and some content.</p>
+			</div>
+			<div class="tail-v">
+				<span class="red weight-bold">$23.00</span>
+			</div>
+	</li>
+</ul>
+			{% endhighlight %}
+		</div>
+	</div>
+</section>
+
+
+<section>
+	
+	<p>Adding border and padding, to keep everything wrapped in.</p>
+<div class="border-grey-light">
+		<div class="box">
+
+			<div class="card box border-grey-dark box-grey-light">
+				<div class="c-3 rspace">
+					<img class="image-fill" src="/assets/images/upl2.png">
+				</div>
+				<div class="content">
+					<h4 class="f4">Card Title</h4>
+					<p>This is a simple card with a title and some content.</p>
+				</div>
+				<div class="tail txt-r">
+					<span class="small">Jul 2, 2023</span>
+					<span class="red weight-bold">$23.00</span>
+				</div>
+			</div>
+
+		</div>
+		<div class="box box-grey-dark">
+{% highlight "html" %}
+<div class="card box border-grey-dark box-grey-light">
+	<div class="c-3 rspace">
+		<img class="image-fill" src="/assets/images/upl2.png">
+	</div>
+	<div class="content">
+		<h4 class="f4">Card Title</h4>
+		<p>This is a simple card with a title and some content.</p>
+	</div>
+	<div class="tail txt-r">
+		<span class="small">Jul 2, 2023</span>
+		<span class="red weight-bold">$23.00</span>
+	</div>
+</div>
+{% endhighlight %}
+		</div>
+	</div>
+</section>
+
+<style>
+	.image-fill {
+		object-fit: cover;
+		object-position: center;
+		width: 100%;
+		height: 100%;
+	}
+</style>

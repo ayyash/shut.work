@@ -1,0 +1,89 @@
+---
+layout: "design"
+title: "Design"
+---
+
+<section>
+	<h3 class="f5">
+		Labels
+	</h3>
+	<p>Labels are small inline elements used to tag, categorize, or highlight content. Apply the <code>label</code> class,
+		then add a color class to style it.</p>
+
+	<div class="border-grey-light">
+		<div class="box">
+			<span class="label label-red">Red</span>
+			<span class="label label-blue">Blue</span>
+			<span class="label label-green">Green</span>
+			<span class="label label-yellow">Yellow</span>
+			<span class="label label-white">White</span>
+			<span class="label label-grey-light">Grey light</span>
+		</div>
+		<div class="box box-grey-dark">
+			<div class="bthin">HTML</div>
+			{% highlight "html" %}
+<span class="label label-red">Red</span>
+<span class="label label-blue">Blue</span>
+<span class="label label-green">Green</span>
+<span class="label label-yellow">Yellow</span>
+<span class="label label-white">White</span>
+<span class="label label-grey-light">Grey light</span>
+			{% endhighlight %}
+
+			<div class="bthin">Style</div>
+			<pre><code class="language-css">.label {
+	padding: var(--sh-label-padding);
+	border-radius: var(--sh-label-radius);
+	display: inline-block;
+}
+
+/* generated for each color in the palette */
+.label-red {
+	background-color: var(--sh-red);
+	color: var(--sh-white);
+}
+/* ... label-blue, label-green, label-yellow, label-grey-light ... */
+
+.label-white {
+	border: 1px solid var(--sh-grey);
+}</code></pre>
+		</div>
+	</div>
+</section>
+
+
+<section>
+	<p>When the label is a link, it gets a transition, and a lighter background on hover.</p>
+
+	<div class="border-grey-light">
+		<div class="box">
+			<a href="#" class="label label-red">Red</a>
+			<a href="#" class="label label-blue">Blue</a>
+			<a href="#" class="label label-green">Green</a>
+			<a href="#" class="label label-yellow">Yellow</a>
+			<a href="#" class="label label-white">White</a>
+			<a href="#" class="label label-grey-light">Grey light</a>
+		</div>
+		<div class="box box-grey-dark">
+			<div class="bthin">HTML</div>
+			{% highlight "html" %}
+<a href="#" class="label label-red">Red</a>
+<a href="#" class="label label-blue">Blue</a>
+<a href="#" class="label label-green">Green</a>
+<a href="#" class="label label-yellow">Yellow</a>
+<a href="#" class="label label-white">White</a>
+<a href="#" class="label label-grey-light">Grey light</a>
+			{% endhighlight %}
+
+			<div class="bthin">Style</div>
+			<pre><code class="language-css">a.label {
+	transition: background-color 0.15s, color 0.15s;
+}
+
+/* lighter shade on hover, for each color */
+a.label-red:hover {
+	background-color: /* red lightened by 15% */;
+}</code></pre>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,44 @@
+---
+layout: "design"
+title: "Design"
+---
+
+<section>
+		<h3 class="f5">Page layout</h3>
+		<p>
+			Begin with a <code  class="shut-inline">.page</code> for responsive behavior, and add 
+			<code class="shut-inline">.container</code> to add padding. 
+		</p>
+		
+{% highlight "html" %}
+<div class="page">
+  <div class="container">
+    <h2>ShutLayout</h2>
+    <p><strong>.page</strong> controls responsive behavior, <strong>.container</strong> adds paddings</p>
+  </div>
+</div>
+<div style="background-color:#f3f3f3">
+  <div class="page">
+    <div class="container">
+      <h3>Page content</h3>
+      <p>This is content in another <strong>page</strong> class element, surrounded by a different background.</p>
+    </div>
+  </div>
+</div>
+<header>
+  <div class="page">
+    <div class="container">
+        Header, use container to add padding
+    </div>
+  </div>
+</header>
+<footer>
+  <div class="page">
+    <ul>
+      <li>copyrights</li>
+      <li><a>Footer link</a></li>
+    </ul>
+  </div>
+</footer>
+{% endhighlight %}
+</section>
